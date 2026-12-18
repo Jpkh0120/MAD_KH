@@ -1,6 +1,6 @@
-import 'package:flutter/material.dart';
+import "package:flutter/material.dart";
 
-class Block extends StatelessWidget{
+class Block extends StatelessWidget {
   const Block(
     this.title,
     this.image, {
@@ -9,14 +9,13 @@ class Block extends StatelessWidget{
     this.number = 0,
   });
 
+  final String title;
+  final String image;
+  final Color colour;
+  final int number;
 
-final String title;
-final String image;
-final Color colour;
-final int number;
-
-@override
-Widget build(BuildContext context) {
+  @override
+  Widget build(BuildContext context) {
     return Container(
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(color: colour),
